@@ -1,13 +1,11 @@
 package com.darkand.vetcareprobackend.controller;
-import org.apache.coyote.Response;
 import org.springframework.http.HttpStatus;
 import com.darkand.vetcareprobackend.model.Especie;
 import com.darkand.vetcareprobackend.services.EspecieService;
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.http.ResponseEntity;
 import java.util.List;
-import java.util.ResourceBundle;
+
 
 @RestController
 @RequestMapping("/api/especies")
