@@ -19,7 +19,7 @@ public class Especie {
     private String nombre;
 
     //Constructor vacio requerido por spring
-    public   Especie(){ }
+    public Especie(){ }
 
     //Getters:
     public Long getId(){

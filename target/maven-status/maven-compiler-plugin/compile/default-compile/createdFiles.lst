@@ -1,0 +1,4 @@
+com\darkand\vetcareprobackend\services\EspecieService.class
+com\darkand\vetcareprobackend\repository\EspecieRepository.class
+com\darkand\vetcareprobackend\model\Especie.class
+com\darkand\vetcareprobackend\controller\EspecieController.class
