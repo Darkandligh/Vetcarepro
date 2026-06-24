@@ -30,7 +30,9 @@ public class RazaService {
         Raza raza1 = razaRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("No se encontro el id ingresado"));
 
+
         raza1.setNombre(raza.getNombre());
+        raza1.setEspecie(raza.getEspecie());
         return razaRepository.save(raza1);
     }
     public void eliminar(Long id){

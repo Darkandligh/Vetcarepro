@@ -15,7 +15,6 @@ public class Raza {
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "id_especie", nullable = false)
-    @JsonBackReference
     private Especie especie;
 
     @Column(nullable = false, length = 50)
@@ -28,6 +27,8 @@ public class Raza {
     public Long getId(){return  this.id;}
     public Long getIdEspecie(){return this.especie.getId();}
     public String getNombre(){return this.nombre;}
+    public Especie getEspecie(){return  this.especie;}
+
 
     //Setters
     public void setId(Long id){this.id = id;}
