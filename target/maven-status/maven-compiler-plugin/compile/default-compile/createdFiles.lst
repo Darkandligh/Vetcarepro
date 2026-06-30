@@ -2,11 +2,15 @@ com\darkand\vetcareprobackend\repository\UsuarioRepository.class
 com\darkand\vetcareprobackend\services\UsuarioService.class
 com\darkand\vetcareprobackend\controller\UsuarioController.class
 com\darkand\vetcareprobackend\repository\EspecieRepository.class
-com\darkand\vetcareprobackend\controller\Razacontroller.class
+com\darkand\vetcareprobackend\repository\ClienteRepository.class
+com\darkand\vetcareprobackend\controller\ClienteController.class
+com\darkand\vetcareprobackend\controller\RazaController.class
+com\darkand\vetcareprobackend\services\ClienteService.class
 com\darkand\vetcareprobackend\model\Raza.class
 com\darkand\vetcareprobackend\services\RazaService.class
 com\darkand\vetcareprobackend\model\Especie.class
 com\darkand\vetcareprobackend\controller\EspecieController.class
+com\darkand\vetcareprobackend\model\Cliente.class
 com\darkand\vetcareprobackend\services\EspecieService.class
 com\darkand\vetcareprobackend\model\Usuario.class
 com\darkand\vetcareprobackend\repository\RazaRepository.class

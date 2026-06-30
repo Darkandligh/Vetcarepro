@@ -8,10 +8,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/razas")
-public class Razacontroller {
+public class RazaController {
 
     private final RazaService razaService;
-    public Razacontroller(RazaService razaService) {this.razaService = razaService;}
+    public RazaController(RazaService razaService) {this.razaService = razaService;}
 
     @GetMapping
     public ResponseEntity<List<Raza>> listarTodos(){

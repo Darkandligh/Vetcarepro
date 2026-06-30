@@ -13,11 +13,10 @@ import java.util.List;
 public class UsuarioController {
 
     private final UsuarioService usuarioService;
-    private final ResourceLoader resourceLoader;
 
-    public UsuarioController(UsuarioService usuarioService, ResourceLoader resourceLoader) {this.usuarioService = usuarioService;
-        this.resourceLoader = resourceLoader;
-    }
+
+    public UsuarioController(UsuarioService usuarioService)
+    {this.usuarioService = usuarioService;}
 
 
     @PostMapping
