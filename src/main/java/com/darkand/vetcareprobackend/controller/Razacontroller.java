@@ -17,6 +17,7 @@ public class Razacontroller {
     public ResponseEntity<List<Raza>> listarTodos(){
         return ResponseEntity.ok(razaService.listarTodos());
     }
+
     @GetMapping("/{id}")
     public ResponseEntity<Raza> buscarPorId(@PathVariable Long id){
         return ResponseEntity.ok(razaService.buscarPorId(id));
